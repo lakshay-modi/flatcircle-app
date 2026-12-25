@@ -19,3 +19,9 @@ Only download Flatcircle from this repository or getflatcircle.xyz.
 ## iPhone and iPad
 
 An APK does not work on these. Open getflatcircle.xyz in Safari, tap **Share**, then **Add to Home Screen**.
+
+## Help
+
+- [Help and FAQ](https://getflatcircle.xyz/help)
+- [Terms of use](https://getflatcircle.xyz/legal/terms)
+- [Privacy policy](https://getflatcircle.xyz/legal/privacy)
