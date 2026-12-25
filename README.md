@@ -15,3 +15,7 @@ The first Android app file (APK) is not uploaded yet. When it is, it will be on 
 3. Tap **Install**.
 
 Only download Flatcircle from this repository or getflatcircle.xyz.
+
+## iPhone and iPad
+
+An APK does not work on these. Open getflatcircle.xyz in Safari, tap **Share**, then **Add to Home Screen**.
