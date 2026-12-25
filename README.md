@@ -7,3 +7,11 @@ The website is at https://getflatcircle.xyz.
 ## Download
 
 The first Android app file (APK) is not uploaded yet. When it is, it will be on the [releases page](https://github.com/lakshay-modi/flatcircle-app/releases).
+
+## Install on Android
+
+1. Download `flatcircle.apk` on your phone.
+2. Open it. If Android asks, allow your browser to install apps.
+3. Tap **Install**.
+
+Only download Flatcircle from this repository or getflatcircle.xyz.
